@@ -1,16 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?import javafx.geometry.Insets?>
-<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.*?>
 <?import javafx.scene.layout.VBox?>
 
-<?import javafx.scene.control.Button?>
-<VBox alignment="CENTER" spacing="20.0" xmlns:fx="http://javafx.com/fxml"
+<VBox alignment="CENTER" spacing="20.0"
+      xmlns:fx="http://javafx.com/fxml"
       fx:controller="org.example.csc311_assignment01_gettingstarted.AppController">
+
     <padding>
         <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
     </padding>
 
+    <!-- ToDo 01: add two text fields to the GUI so that the user can find the sum -->
+    <TextField fx:id="numberField1" promptText="Enter first number"/>
+    <TextField fx:id="numberField2" promptText="Enter second number"/>
+
+    <!-- ToDo 02: when the button is clicked show the output on the screen -->
+    <Button text="Calculate Sum" onAction="#onCalculateButtonClick"/>
+
     <Label fx:id="welcomeText"/>
-    <Button text="Hello!" onAction="#onCalculateButtonClick"/>
+
 </VBox>
